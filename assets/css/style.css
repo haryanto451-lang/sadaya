@@ -20,7 +20,7 @@ button:disabled { cursor: default; opacity: .4; }
 }
 .kepala { text-align: center; color: var(--di-latar); padding: 44px 16px 18px; }
 .kepala p { margin: 0; }
-.logo { width: 88px; height: 88px; object-fit: contain; background: #fff; border-radius: 22px; padding: 7px; box-shadow: 0 10px 25px rgba(0,0,0,.2); }
+.logo { width: 112px; height: 128px; object-fit: contain; filter: drop-shadow(0 8px 14px rgba(0,0,0,.22)); }
 .kepala h1 { margin: 12px 0 2px; font-size: clamp(40px, 10vw, 60px); letter-spacing: .12em; text-indent: .12em; line-height: 1.05; font-weight: 800; }
 .kepanjangan { font-size: clamp(11px, 3.2vw, 15px); font-weight: 700; letter-spacing: .12em; }
 .sekolah { font-size: clamp(13px, 3.6vw, 17px); margin-top: 4px !important; letter-spacing: .06em; }
@@ -156,7 +156,7 @@ input[type=file] { font-size: 13px !important; font-weight: 400; max-width: 100%
 @media (min-width: 600px) { .deret-chip { flex-wrap: wrap; justify-content: center; } .deret-chip::before, .deret-chip::after { display: none; } }
 @media (max-width: 599px) {
   .kepala { padding: 30px 12px 12px; }
-  .logo { width: 64px; height: 64px; border-radius: 17px; padding: 5px; }
+  .logo { width: 84px; height: 96px; }
   .kepala h1 { margin-top: 8px; font-size: 38px; }
   .slogan { margin-top: 4px !important; font-size: 13px; }
   .deret-chip { padding-top: 10px; }

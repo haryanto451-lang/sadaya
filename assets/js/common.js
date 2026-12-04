@@ -144,6 +144,6 @@
     IKON: IKON, svg: svg, el: el, ubinIkon: ubinIkon, gambarAman: gambarAman, urlValid: urlValid,
     apiUrl: apiUrl, panggil: panggil, simpanLokal: simpanLokal, bacaLokal: bacaLokal,
     terapkanTema: terapkanTema, tahunAjaran: tahunAjaran, toast: toast,
-    LOGO_BAWAAN: 'assets/icons/logo-sementara.svg'
+    LOGO_BAWAAN: 'assets/icons/logo-smpn2demak.png'
   };
 })();

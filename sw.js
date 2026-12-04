@@ -1,7 +1,7 @@
 /* Cache kerangka aplikasi. Jaringan didahulukan agar pembaruan langsung terpakai. */
-var CACHE = 'sadaya-v1';
+var CACHE = 'sadaya-v2';
 var BERKAS = ['./', 'index.html', 'admin.html', 'assets/css/style.css', 'assets/js/config.js', 'assets/js/common.js',
-  'assets/js/portal.js', 'assets/js/admin.js', 'manifest.webmanifest', 'assets/icons/logo-sementara.svg', 'assets/icons/icon-192.png'];
+  'assets/js/portal.js', 'assets/js/admin.js', 'manifest.webmanifest', 'assets/icons/logo-smpn2demak.png', 'assets/icons/icon-192.png'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(BERKAS); }).then(function () { return self.skipWaiting(); }));
