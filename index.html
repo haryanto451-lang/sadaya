@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SADAYA – SMP Negeri 2 Demak</title>
+  <meta name="description" content="Satu Portal, Semua Aplikasi Sekolah – SMP Negeri 2 Demak">
+  <meta name="theme-color" content="#f97316">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="SADAYA">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="tombol-admin" href="admin.html">⚙ Admin</a>
+
+  <header class="kepala">
+    <img id="logo" class="logo" src="assets/icons/logo-sementara.svg" alt="Logo sekolah">
+    <h1 id="nama-aplikasi">SADAYA</h1>
+    <p id="kepanjangan" class="kepanjangan">SATU AKSES UNTUK SEMUA LAYANAN</p>
+    <p id="nama-sekolah" class="sekolah">SMP NEGERI 2 DEMAK</p>
+    <p id="slogan" class="slogan">“Satu Portal, Semua Aplikasi Sekolah”</p>
+  </header>
+
+  <main class="utama">
+    <input id="cari" class="cari" type="search" placeholder="Cari aplikasi…" aria-label="Cari aplikasi" autocomplete="off">
+    <nav id="chip" class="deret-chip" aria-label="Kategori"></nav>
+    <div class="alat">
+      <button id="tombol-favorit" type="button" class="chip" aria-pressed="false">☆ Atur Favorit</button>
+      <button id="tombol-pasang" type="button" class="chip" hidden>⤓ Pasang Aplikasi</button>
+    </div>
+    <p id="info" class="info" role="status" hidden></p>
+    <div id="isi" aria-live="polite"><p class="panel hampa">Memuat aplikasi…</p></div>
+  </main>
+
+  <footer id="kaki" class="kaki">SMP NEGERI 2 DEMAK</footer>
+  <div id="toast" role="status"></div>
+  <noscript><p class="info">Aktifkan JavaScript untuk menggunakan SADAYA.</p></noscript>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/portal.js"></script>
+</body>
+</html>
